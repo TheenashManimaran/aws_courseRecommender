@@ -1,0 +1,24 @@
+# Dependencies
+**/node_modules/
+**/.venv*/
+**/venv*/
+**/env*/
+backend/package/
+.env
+
+# Build outputs
+**/dist/
+**/dist-ssr/
+**/build/
+**/*.pyc
+**/__pycache__/
+
+# Database and Data
+*.db
+*.sqlite3
+*.csv
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
